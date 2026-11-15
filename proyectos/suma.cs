@@ -1,3 +1,4 @@
+// EJG: suma de dos números enteros y muestra del resultado.
 using System;
 
 public static class Suma
