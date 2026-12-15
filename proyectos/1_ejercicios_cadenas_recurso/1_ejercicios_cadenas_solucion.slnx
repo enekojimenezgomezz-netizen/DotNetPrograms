@@ -1,0 +1,17 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ejercicio1.test/ejercicio1.test.csproj" />
+  <Project Path="ejercicio1/ejercicio1.csproj" />
+  <Project Path="ejercicio2.test/ejercicio2.test.csproj" />
+  <Project Path="ejercicio2/ejercicio2.csproj" />
+  <Project Path="ejercicio3.test/ejercicio3.test.csproj" />
+  <Project Path="ejercicio3/ejercicio3.csproj" />
+  <Project Path="ejercicio4.test/ejercicio4.test.csproj" />
+  <Project Path="ejercicio4/ejercicio4.csproj" />
+  <Project Path="ejercicio5.test/ejercicio5.test.csproj" />
+  <Project Path="ejercicio5/ejercicio5.csproj" />
+</Solution>
